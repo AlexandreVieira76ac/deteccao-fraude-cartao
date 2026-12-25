@@ -29,7 +29,7 @@ O `GridSearchCV` foi aplicado à regressão logística, escolhendo pelo recall.
 ## Limiar escolhido e resultado no teste
 Escolhi o Random Forest com limiar 0,3, o maior F1 na validação. Em relação a 0,5, o recall subiu de 0,746 para 0,804 e a precisão caiu de 0,943 para 0,907.
 
-No teste, a curva de precisão e recall teve precisão média (AP) de 0,79, e a curva ROC teve AUC de 0,91. O relatório de classificação está na seção 5 do notebook.
+No teste, o modelo teve recall de 0,747, precisão de 0,947 e F1 de 0,835 na classe de fraude: encontrou cerca de 3 em cada 4 das 95 fraudes. A precisão média (AP) foi de 0,79 e a AUC da curva ROC, 0,91. O recall ficou abaixo do obtido na validação (0,804).
 
 ## O que o SHAP mostrou
 Na primeira transação do teste marcada como fraude (pontuação 0,84), as variáveis que mais aumentaram a pontuação foram V14 (+0,15), V17 (+0,09), V10, V16 e V12 (+0,07 cada). Como são componentes de PCA, não é possível dizer o que representam.
